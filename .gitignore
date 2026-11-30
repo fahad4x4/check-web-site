@@ -1,0 +1,15 @@
+# نظام
+.DS_Store
+Thumbs.db
+
+# بايثون
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.log
+
+# إعدادات محلية
+.env
+.env.*
